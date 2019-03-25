@@ -6,4 +6,7 @@ will randomly sometimes not match
 AaBbAaBbAaBbAaBb
  ![strange result](https://github.com/cormacmchale/GraphTheory/blob/master/anomalies/wut.PNG)
 
+## Precedence
+Unsure about the recursion error when you give the + operator a smaller precedence than the kleene star
+
 ***results I don't understand**
