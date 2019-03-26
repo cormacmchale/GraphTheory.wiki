@@ -1,6 +1,16 @@
 Welcome to the GraphTheory wiki!
 
 # **Unexpected Results***
+## Odd number of a's
+![oddA](https://github.com/cormacmchale/GraphTheory/blob/master/anomalies/WhyNo3a.PNG)
+
+Here I was expecting the NFA to accept strings with an odd number of a's but it wasn't working
+
+![fixOddA](https://github.com/cormacmchale/GraphTheory/blob/master/anomalies/Fix3a.PNG)
+edit: this code seeems to have fixed that problem
+
+***
+
 ##  (A+.a+.B+.b+)*
 will randomly sometimes not match
 AaBbAaBbAaBbAaBb
