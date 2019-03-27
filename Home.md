@@ -1,6 +1,6 @@
 Welcome to the GraphTheory wiki!
 
-**# Description of Program**
+**#Description of Program**
 
 This python program takes a string in infix notation and converts it to a regular expression which identifies a set of particular strings. It does this using three python files.
 ## shunt.py
