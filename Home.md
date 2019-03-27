@@ -35,6 +35,12 @@ Pop the NFA of the stack. Make a new initial state. Make this point towards the 
 ***
 
 ## regExMatching.py
+regExMatching is comprised of two functions:
+
+1.FollowE:
+A state is passed into this function as a parameter.
+This function begins by initializing a set of states. Then following all the edges from the state passed into the function that are not labeled with a character and for each state that you visit pass the state into a set of states representing where you are currently at in your automaton.
+The set of states is then returned from the function.
 
 # **Unexpected Results***
 ## Odd number of a's
@@ -60,3 +66,5 @@ edit: see precedence edit
 Unsure about the recursion error when you give the + operator a smaller precedence than the kleene star
 
 edit: after talking to the lecturer it turns out that I was wrong about the way I was programming a solution. Specifically because Thompsons algorithm should have no edges pointing out of the accept state!
+
+edit: see precedence issue
