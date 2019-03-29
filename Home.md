@@ -42,6 +42,9 @@ A state is passed into this function as a parameter.
 This function begins by initializing a set of states. Then following all the edges from the state passed into the function that are not labeled with a character and for each state that you visit pass the state into a set of states representing where you are currently at in your automaton.
 The set of states is then returned from the function.
 
+2.Match:
+Match takes in a string in infix and also a regular string to compare against the NFA built from the infix string to see if it is accepted. First shunt(infix) and then build the NFA from the compile function from thompsons.py. Initialize two empty sets to keep track of the set of states you are in as you run the string through the NFA. First make the currentState set the set of states following all of the initial E arrows. Then for each character in the string.. check if a label representing accepting that character is present in the set of current states. If found build up the next set of states by following the edges from the node with that label. Make current state the next set of states and empty nextState and repeat the logic. At the end of the string if there is an accept state in currentState then the string has been accepted by the NFA.
+
 # **Unexpected Results***
 ## Odd number of a's
 ![oddA](https://github.com/cormacmchale/GraphTheory/blob/master/anomalies/WhyNo3a.PNG)
